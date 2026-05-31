@@ -1,0 +1,16 @@
+# 不上传图片文件夹
+/pic/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 日志文件
+*.log
+
+/outputs/
